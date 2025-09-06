@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رحلة إلى الفضاء</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- طبقة النجوم المتحركة -->
+    <div id="stars"></div>
+    <div id="stars2"></div>
+    <div id="stars3"></div>
+
+    <!-- شريط التنقل -->
+    <nav>
+        <div class="logo">رحلة إلى الفضاء</div>
+        <ul>
+            <li><a href="#hero">الرئيسية</a></li>
+            <li><a href="#planets">الكواكب</a></li>
+            <li><a href="#galaxies">المجرات</a></li>
+            <li><a href="#stars-blackholes">النجوم والثقوب السوداء</a></li>
+            <li><a href="#facts">حقائق</a></li>
+        </ul>
+    </nav>
+
+    <!-- القسم الرئيسي مع تأثير Parallax -->
+    <header id="hero">
+        <div class="hero-content">
+            <h1>استكشف الكون</h1>
+            <p>موقع تفاعلي لاستكشاف عجائب الفضاء بناءً على مصادر علمية موثوقة.</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- قسم الكواكب -->
+        <section id="planets">
+            <h2>كواكب المجموعة الشمسية</h2>
+            <div class="cards-container">
+                <!-- بطاقة كوكب (مثال) - كرر هذا الهيكل لبقية الكواكب -->
+                <div class="card">
+                    <img src="عطارد.jpeg" alt="كوكب عطارد">
+                    <div class="card-content">
+                        <h3>عطارد</h3>
+                        <p>أصغر كواكب المجموعة الشمسية وأقربها إلى الشمس. [أضف هنا معلومات مختصرة وموثوقة من NASA].</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="الزهرة.jpeg" alt="كوكب الزهرة">
+                    <div class="card-content">
+                        <h3>الزهرة</h3>
+                        <p>يُعرف بتوأم الأرض لحجمه المماثل، لكنه يمتلك غلافًا جويًا سامًا وحرارة سطحية شديدة. [أضف هنا معلومات مختصرة وموثوقة من NASA].</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="الارض.jpg" alt="كوكب الأرض">
+                    <div class="card-content">
+                        <h3>الأرض</h3>
+                        <p>كوكبنا، المكان الوحيد المعروف حتى الآن الذي توجد فيه حياة. [أضف هنا معلومات مختصرة وموثوقة من NASA].</p>
+                    </div>
+                </div>
+                 <!-- أضف بطاقات لبقية الكواكب هنا: المريخ، المشتري، زحل، أورانوس، نبتون -->
+            </div>
+        </section>
+
+        <!-- قسم المجرات -->
+        <section id="galaxies">
+            <h2>المجرات</h2>
+            <div class="content-box">
+                <img src="اندروميدا.jpeg" alt="مجرة أندروميدا">
+                <p>المجرات هي تجمعات هائلة من النجوم والغازات والغبار والمادة المظلمة التي ترتبط ببعضها البعض بفعل الجاذبية. مجرتنا، درب التبانة، هي مجرد واحدة من مئات المليارات من المجرات في الكون المرئي. [أضف هنا وصفًا وصورًا لمجرات أخرى مثل أندروميدا].</p>
+            </div>
+        </section>
+
+        <!-- قسم النجوم والثقوب السوداء -->
+        <section id="stars-blackholes">
+            <h2>النجوم والثقوب السوداء</h2>
+            <div class="content-box">
+                <p>النجوم هي أجرام سماوية كروية من البلازما تشع الضوء والحرارة. عندما تموت النجوم الضخمة، يمكن أن تنهار على نفسها لتشكل ثقوبًا سوداء، وهي مناطق في الزمكان تكون فيها الجاذبية قوية جدًا لدرجة أنه لا يمكن لأي شيء، حتى الضوء، الهروب منها. <a href="https://science.nasa.gov/astrophysics/focus-areas/black-holes" target="_blank">اقرأ المزيد عن الثقوب السوداء من NASA</a>.</p>
+                <img src="ثقب اسود.jpeg
+                " alt="ثقب أسود">
+            </div>
+        </section>
+
+        <!-- قسم حقائق عن الفضاء -->
+        <section id="facts">
+            <h2>حقائق مدهشة من NASA/ESA</h2>
+            <div class="content-box">
+                <ul>
+                    <li>"يوجد ماء على سطح المريخ على شكل جليد." - NASA</li>
+                    <li>"يوم واحد على كوكب الزهرة أطول من سنة كاملة عليه." - NASA</li>
+                    <li>"أطلقت وكالة الفضاء الأوروبية (ESA) مهمة Rosetta التي هبطت بنجاح على مذنب." - ESA</li>
+                    <li>"يمكن أن تتسع جميع كواكب المجموعة الشمسية الأخرى داخل كوكب المشتري." - NASA</li>
+                </ul>
+                <p>تأكد دائمًا من الحصول على أحدث الحقائق من المصادر الرسمية.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- قسم المصادر -->
+    <footer>
+        <h3>المصادر العلمية</h3>
+        <div class="sources-links">
+            <a href="https://www.nasa.gov/" target="_blank">NASA</a>
+            <a href="https://www.esa.int/" target="_blank">ESA</a>
+            <a href="https://hubblesite.org/" target="_blank">HubbleSite</a>
+            <a href="https://www.nationalgeographic.com/science/space" target="_blank">National Geographic</a>
+        </div>
+        <p>&copy; 2025 رحلة إلى الفضاء. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>

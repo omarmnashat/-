@@ -1,0 +1,251 @@
+/* --- الإعدادات العامة والخطوط --- */
+:root {
+    --primary-color: #0a0f1f; /* أزرق ليلي داكن */
+    --secondary-color: #1a2035; /* لون ثانوي أغمق قليلاً */
+    --text-color: #e0e0e0; /* لون النص (أبيض مائل للرمادي) */
+    --accent-color: #3d8bff; /* لون مميز (أزرق ساطع) */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /* لتفعيل التنقل السلس عبر CSS */
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    overflow-x: hidden; /* منع التمرير الأفقي */
+}
+
+/* --- خلفية النجوم المتحركة --- */
+/* تم إنشاء 3 طبقات من النجوم بأحجام وسرعات مختلفة لإعطاء عمق */
+@keyframes move-twink-back {
+    from {background-position:0 0;}
+    to {background-position:-10000px 5000px;}
+}
+
+#stars, #stars2, #stars3 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    z-index: -1; /* خلف كل شيء */
+}
+
+#stars {
+    background: transparent url(https://www.script-tutorials.com/demos/360/images/stars.png) repeat top center;
+    animation: move-twink-back 200s linear infinite;
+}
+
+#stars2 {
+    background: transparent url(https://www.script-tutorials.com/demos/360/images/twinkling.png) repeat top center;
+    animation: move-twink-back 150s linear infinite;
+}
+
+#stars3 {
+    background: transparent url(https://www.script-tutorials.com/demos/360/images/clouds.png) repeat top center;
+    animation: move-twink-back 100s linear infinite;
+}
+
+/* --- شريط التنقل --- */
+nav {
+    position: sticky; /* يجعله يلتصق بأعلى الصفحة عند التمرير */
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background-color: rgba(10, 15, 31, 0.8); /* خلفية شبه شفافة */
+    backdrop-filter: blur(10px); /* تأثير ضبابي للخلفية */
+    z-index: 1000;
+    border-bottom: 1px solid var(--secondary-color);
+}
+
+nav .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--accent-color);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-right: 2rem;
+}
+
+nav ul li a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--accent-color); /* تأثير Hover */
+}
+
+/* --- القسم الرئيسي (Hero) مع تأثير Parallax --- */
+header#hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh; /* ارتفاع يملأ الشاشة */
+    color: white;
+    /* الصورة وتأثير Parallax */
+    background-image: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072');
+    background-attachment: fixed; /* هذا هو سر تأثير Parallax */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+/* --- تصميم الأقسام العامة --- */
+main {
+    width: 100%;
+}
+
+section {
+    padding: 5rem 10%;
+    border-bottom: 1px solid var(--secondary-color);
+}
+
+section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--accent-color);
+}
+
+/* --- تصميم بطاقات الكواكب --- */
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.card {
+    background-color: var(--secondary-color);
+    border-radius: 15px;
+    overflow: hidden;
+    width: 300px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* تأثير انتقالي للـ Hover */
+}
+
+.card:hover {
+    transform: translateY(-10px); /* تأثير رفع البطاقة عند Hover */
+    box-shadow: 0 8px 25px rgba(61, 139, 255, 0.3);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 1.5rem;
+}
+
+.card-content h3 {
+    color: var(--accent-color);
+    margin-bottom: 0.5rem;
+}
+
+/* --- تصميم الأقسام ذات المحتوى العام --- */
+.content-box {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: var(--secondary-color);
+    padding: 2rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: center;
+    text-align: center;
+}
+
+.content-box img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.content-box ul {
+    list-style-position: inside;
+    text-align: right;
+}
+
+/* --- قسم المصادر (Footer) --- */
+footer {
+    text-align: center;
+    padding: 3rem 5%;
+    background-color: var(--secondary-color);
+}
+
+footer h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.sources-links a {
+    color: var(--text-color);
+    text-decoration: none;
+    margin: 0 1rem;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.sources-links a:hover {
+    color: var(--accent-color);
+}
+
+footer p {
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+/* --- تصميم متجاوب للشاشات الصغيرة --- */
+@media (max-width: 768px) {
+    nav ul {
+        display: none; /* إخفاء القائمة في الشاشات الصغيرة (يمكن تطويرها لاحقًا لقائمة منسدلة) */
+    }
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    .hero-content p {
+        font-size: 1.2rem;
+    }
+    section {
+        padding: 4rem 5%;
+    }
+}
